@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: Srisubiksha S** | | **Reg. No.:26008987** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date: 05/12/2026** | | **Batch / Section:26ODJ153** | |
 
 ---
 
@@ -53,25 +53,29 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+<img width="1600" height="573" alt="WhatsApp Image 2026-12-06 at 1 29 09 AM" src="https://github.com/user-attachments/assets/3c08d6fd-8196-4337-841f-95003bed3da9" />
+
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+<img width="1600" height="467" alt="WhatsApp Image 2026-12-06 at 1 29 44 AM" src="https://github.com/user-attachments/assets/26def4e7-99e2-4903-918d-43c6bfd92e97" />
+
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+<img width="1600" height="455" alt="WhatsApp Image 2026-12-06 at 1 31 34 AM" src="https://github.com/user-attachments/assets/8c1c14dc-7206-486c-96c1-aa704c6ec557" />
+
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
+<img width="1600" height="691" alt="WhatsApp Image 2026-12-06 at 1 32 22 AM" src="https://github.com/user-attachments/assets/8b9f849d-655f-4616-a523-e0333b9686d6" />
+
 
 **Figure 4:** Full wave bridge rectifier with filter
 
@@ -81,25 +85,31 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Half wave rectifier without filter – waveform
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
+<img width="980" height="1171" alt="WhatsApp Image 2026-12-06 at 1 17 06 AM" src="https://github.com/user-attachments/assets/4230e3c5-8918-4149-bca9-374b072dd913" />
+
 
 **Figure 5:** Proteus waveform – half wave rectifier without filter
 
 ### Half wave rectifier with filter – waveform
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
+<img width="998" height="1204" alt="WhatsApp Image 2026-12-06 at 1 17 27 AM" src="https://github.com/user-attachments/assets/2fd30a41-8ad2-4027-9b31-282f14dc09d5" />
+
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
+<img width="1179" height="1175" alt="WhatsApp Image 2026-12-06 at 1 17 42 AM" src="https://github.com/user-attachments/assets/c71c0931-d3a2-4cd7-9a7c-094e14e30b3e" />
+<img width="1024" height="494" alt="WhatsApp Image 2026-12-06 at 1 18 44 AM" src="https://github.com/user-attachments/assets/54798c15-8734-45a6-9bf8-c10d358f5dbb" />
+
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
+<img width="986" height="1100" alt="WhatsApp Image 2026-12-06 at 1 19 19 AM" src="https://github.com/user-attachments/assets/2f232f7e-247e-48d5-af57-34aca446f71f" />
+<img width="1600" height="596" alt="WhatsApp Image 2026-12-06 at 1 19 37 AM" src="https://github.com/user-attachments/assets/66854776-462c-4da3-bd90-b8d511124497" />
+
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
 
@@ -139,6 +149,10 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 - **% Regulation = (VNL − VFL) / VFL × 100**
 
 Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
+## TABULATION
+
+<img width="1600" height="559" alt="WhatsApp Image 2026-12-06 at 1 26 24 AM" src="https://github.com/user-attachments/assets/2805271b-7b49-4513-b65e-0330ee285325" />
+<img width="1600" height="566" alt="WhatsApp Image 2026-12-06 at 1 26 52 AM" src="https://github.com/user-attachments/assets/a21b430f-c9f3-45bc-bf8b-ecfb53678c95" />
 
 ## RESULT
 
